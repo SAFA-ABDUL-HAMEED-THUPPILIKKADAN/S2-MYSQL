@@ -1,0 +1,1 @@
+CREATE TABLE employees(employee_id INT PRIMARY KEY NOT NULL, first_name VARCHAR(50), last_name VARCHAR(50), email VARCHAR(100) NOT NULL UNIQUE, phone_number INT, hire_date DATE, job_id INT NOT NULL, salary FLOAT, manager_id INT NOT NULL, department_id INT NOT NULL);
